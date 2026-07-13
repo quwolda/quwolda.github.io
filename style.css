@@ -13,26 +13,20 @@ p, span {
   color: var(--text-color) 
 }
 
-
-#message {
-  position: relative; 
-  left: 90px;         
-  top: -40px;         
-  width: calc(100vw - 90px); 
-}
-
+/* discord-profile */ 
 
 #discord-avatar {
-  width: 64px;
-  height: 64px;
+  width: 60px;
+  height: 60px;
   border-radius: 50%; 
   object-fit: cover;
 }
 
 #discord-name {
+  font-size: 16px;
   position: relative;
   top: -45px;  
-  left: -20px;
+  left: -25px;
 }
 
 .status-dot {
@@ -52,3 +46,14 @@ p, span {
 .status-idle { background-color: #faa61a; }   /* Желтый (Не активен) */
 .status-dnd { background-color: #f04747; }    /* Красный (Не беспокоить) */
 .status-offline { background-color: var(--status-offline-color); }/* Серый (Не в сети) */
+
+/* discord-message */
+
+#message {
+  font-size: 16px;
+  position: relative; 
+  left: 75px;         
+  top: -50px;         
+  width: calc(100vw - 90px); 
+}
+
