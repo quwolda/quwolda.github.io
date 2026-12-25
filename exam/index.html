@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Экзамен ПМ — шпаргалка</title>
+  <link rel="icon" href="../img/icon.png" type="image/png">
+  <style>
+    :root {
+      --bg: #0f1117;
+      --card: #171a24;
+      --text: #e6e9f2;
+      --muted: #9aa3b8;
+      --accent: #7aa2f7;
+      --border: #262b3d;
+      --code-bg: #0b0d12;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    #content {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px 28px;
+    }
+    #content h1, #content h2, #content h3 {
+      margin-top: 1.4em;
+      line-height: 1.3;
+    }
+    #content h1:first-child, #content h2:first-child { margin-top: 0; }
+    #content hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 24px 0;
+    }
+    #content code {
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 2px 6px;
+      font-size: 0.9em;
+    }
+    #content pre {
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      overflow-x: auto;
+    }
+    #content pre code {
+      background: none;
+      border: none;
+      padding: 0;
+      font-size: 13px;
+    }
+    #content table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+    #content th, #content td {
+      border: 1px solid var(--border);
+      padding: 8px 12px;
+      text-align: left;
+    }
+    #content th {
+      background: #1d2130;
+    }
+    #content blockquote {
+      margin: 16px 0;
+      padding: 8px 16px;
+      border-left: 3px solid var(--accent);
+      color: var(--muted);
+      background: rgba(122, 162, 247, 0.06);
+      border-radius: 0 8px 8px 0;
+    }
+    .muted { color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1 style="margin:0; font-size: 22px;">Экзамен ПМ — шпаргалка</h1>
+        <div class="muted">Теория (30 вопросов) + практика (12 задач)</div>
+      </div>
+      <a href="../">← На главную</a>
+    </header>
+
+    <main id="content">
+      <p class="muted">Загрузка <code>exam_prep_pm.md</code>...</p>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script>
+    fetch('./exam_prep_pm.md')
+      .then(res => {
+        if (!res.ok
